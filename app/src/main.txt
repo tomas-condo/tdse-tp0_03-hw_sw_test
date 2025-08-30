@@ -1,0 +1,17 @@
+Primero son incluidas librerias y llamadas las primitivas.
+
+Luego se inicializa el HAL.
+
+También se inicializa el clock para contar ticks. 
+
+En otras declaraciones, también se inicializan GPIO´s (puertos de entrada y salida de uso general) como también 
+el protocolo de comunicación UART, para que la placa se pueda comunicar con módulos externos.
+
+El archivo se queda en un while(1) actualizando la función de app.c.
+
+Error_Handler() deshabilitará interrupciones, entregandole el control a la aplicación.
+
+Como tipos de datos se utiliza UART_HandleTypeDef huart2, 
+como también structs RCC_OscInitTypeDef o GPIO_InitTypeDef.
+
+Como métodos tenemos main, SystemClock_Config, MX_GPIO_Init, MX_USART2_UART_Init y Error_Handler.

@@ -1,0 +1,10 @@
+Implementa la lógica de la aplicación como también un registro de cuanto dura cada tarea.
+
+Como tipos de datos tenemos uint32_t, volatile uint32_t o bool.
+
+Como estructuras de datos task_cfg_t y task_dta_t que sirven para los parametros de cada tarea.
+
+Arrays de estructuras: task_cfg_list[] y task_dta_list[TASK_QTY].
+
+Como métodos tenemos: app_init() y app_update() y HAL_SYSTICK_Callback() para sumar ticks.
+

@@ -1,0 +1,9 @@
+Este consta de la inicialización del módulo. 
+
+Define diferentes tablas de valores y vectores, donde la propia tabla es una lista ordenada de punteros/entradas.
+
+Se puede notar tambien Reset_Handler como método que copia .data, limpia .bss, llama constructores y entra al main.
+
+Previene errores, proponiendo soluciones auxiliares a interrupciones inesperadas.
+
+Soluciona que determinadas funciones no tiren error en caso de llamarse igual que otras implementadas por el fabricante.
